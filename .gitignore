@@ -1,0 +1,5 @@
+output/
+data/G*.parquet
+data/T.parquet
+data/*.json
+__pycache__/

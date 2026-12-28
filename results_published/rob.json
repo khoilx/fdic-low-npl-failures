@@ -1,0 +1,684 @@
+{
+ "lowNPL_vs_all": {
+  "n_pos_obs": 153,
+  "n_pos_banks": 67,
+  "composite": 0.781,
+  "weakest-composite": [
+   0.042,
+   -0.016,
+   0.105
+  ],
+  "comp_noNPL": 0.797,
+  "comp_noNPL-comp": [
+   0.016,
+   0.01,
+   0.021
+  ],
+  "weakest-comp_noNPL": [
+   0.026,
+   -0.026,
+   0.085
+  ],
+  "comp_noAQ": 0.81,
+  "comp_noAQ-comp": [
+   0.029,
+   -0.012,
+   0.074
+  ],
+  "weakest-comp_noAQ": [
+   0.012,
+   -0.03,
+   0.06
+  ],
+  "comp_oneC": 0.763,
+  "comp_oneC-comp": [
+   -0.018,
+   -0.03,
+   -0.006
+  ],
+  "weakest-comp_oneC": [
+   0.06,
+   -0.0,
+   0.134
+  ],
+  "camels": 0.784,
+  "camels-comp": [
+   0.003,
+   -0.035,
+   0.044
+  ],
+  "weakest-camels": [
+   0.039,
+   -0.001,
+   0.079
+  ],
+  "camels_noA": 0.794,
+  "camels_noA-comp": [
+   0.013,
+   -0.044,
+   0.076
+  ],
+  "weakest-camels_noA": [
+   0.028,
+   -0.01,
+   0.068
+  ],
+  "logit": 0.747,
+  "logit-comp": [
+   -0.034,
+   -0.084,
+   0.014
+  ],
+  "weakest-logit": [
+   0.075,
+   0.02,
+   0.131
+  ],
+  "logit_low": 0.711,
+  "logit_low-comp": [
+   -0.07,
+   -0.16,
+   0.02
+  ],
+  "weakest-logit_low": [
+   0.112,
+   0.021,
+   0.202
+  ],
+  "gbm": 0.673,
+  "gbm-comp": [
+   -0.108,
+   -0.182,
+   -0.036
+  ],
+  "weakest-gbm": [
+   0.15,
+   0.088,
+   0.218
+  ],
+  "zscore": 0.837,
+  "zscore-comp": [
+   0.056,
+   0.001,
+   0.113
+  ],
+  "weakest-zscore": [
+   -0.014,
+   -0.049,
+   0.021
+  ],
+  "equity": 0.744,
+  "equity-comp": [
+   -0.037,
+   -0.121,
+   0.058
+  ],
+  "weakest-equity": [
+   0.078,
+   0.018,
+   0.137
+  ],
+  "weakest": 0.822,
+  "weakest-comp": [
+   0.042,
+   -0.016,
+   0.105
+  ],
+  "weakest_noC": 0.794,
+  "weakest_noC-comp": [
+   0.013,
+   -0.039,
+   0.073
+  ],
+  "weakest-weakest_noC": [
+   0.028,
+   -0.01,
+   0.072
+  ],
+  "redflag": 0.875,
+  "redflag-comp": [
+   0.094,
+   0.048,
+   0.145
+  ],
+  "weakest-redflag": [
+   -0.053,
+   -0.096,
+   -0.012
+  ],
+  "iforest": 0.846,
+  "iforest-comp": [
+   0.065,
+   0.004,
+   0.127
+  ],
+  "weakest-iforest": [
+   -0.024,
+   -0.075,
+   0.033
+  ]
+ },
+ "lowNPL_vs_lowNPLsurv": {
+  "n_pos_obs": 153,
+  "n_pos_banks": 67,
+  "composite": 0.843,
+  "weakest-composite": [
+   0.004,
+   -0.043,
+   0.06
+  ],
+  "comp_noNPL": 0.845,
+  "comp_noNPL-comp": [
+   0.003,
+   -0.003,
+   0.01
+  ],
+  "weakest-comp_noNPL": [
+   0.001,
+   -0.044,
+   0.05
+  ],
+  "comp_noAQ": 0.836,
+  "comp_noAQ-comp": [
+   -0.007,
+   -0.042,
+   0.031
+  ],
+  "weakest-comp_noAQ": [
+   0.01,
+   -0.022,
+   0.045
+  ],
+  "comp_oneC": 0.83,
+  "comp_oneC-comp": [
+   -0.013,
+   -0.025,
+   -0.002
+  ],
+  "weakest-comp_oneC": [
+   0.017,
+   -0.038,
+   0.084
+  ],
+  "camels": 0.833,
+  "camels-comp": [
+   -0.009,
+   -0.051,
+   0.03
+  ],
+  "weakest-camels": [
+   0.013,
+   -0.021,
+   0.046
+  ],
+  "camels_noA": 0.82,
+  "camels_noA-comp": [
+   -0.023,
+   -0.085,
+   0.034
+  ],
+  "weakest-camels_noA": [
+   0.026,
+   -0.009,
+   0.068
+  ],
+  "logit": 0.806,
+  "logit-comp": [
+   -0.037,
+   -0.077,
+   0.014
+  ],
+  "weakest-logit": [
+   0.04,
+   -0.007,
+   0.084
+  ],
+  "logit_low": 0.71,
+  "logit_low-comp": [
+   -0.132,
+   -0.221,
+   -0.037
+  ],
+  "weakest-logit_low": [
+   0.136,
+   0.031,
+   0.229
+  ],
+  "gbm": 0.689,
+  "gbm-comp": [
+   -0.153,
+   -0.223,
+   -0.068
+  ],
+  "weakest-gbm": [
+   0.157,
+   0.084,
+   0.223
+  ],
+  "zscore": 0.869,
+  "zscore-comp": [
+   0.026,
+   -0.02,
+   0.077
+  ],
+  "weakest-zscore": [
+   -0.023,
+   -0.06,
+   0.007
+  ],
+  "equity": 0.751,
+  "equity-comp": [
+   -0.092,
+   -0.177,
+   -0.0
+  ],
+  "weakest-equity": [
+   0.096,
+   0.04,
+   0.158
+  ],
+  "weakest": 0.846,
+  "weakest-comp": [
+   0.004,
+   -0.043,
+   0.06
+  ],
+  "weakest_noC": 0.838,
+  "weakest_noC-comp": [
+   -0.005,
+   -0.041,
+   0.039
+  ],
+  "weakest-weakest_noC": [
+   0.008,
+   -0.026,
+   0.045
+  ],
+  "redflag": 0.905,
+  "redflag-comp": [
+   0.062,
+   0.019,
+   0.113
+  ],
+  "weakest-redflag": [
+   -0.058,
+   -0.098,
+   -0.027
+  ],
+  "iforest": 0.873,
+  "iforest-comp": [
+   0.03,
+   -0.022,
+   0.097
+  ],
+  "weakest-iforest": [
+   -0.026,
+   -0.084,
+   0.018
+  ]
+ },
+ "lowEQUITY_vs_all": {
+  "n_pos_obs": 189,
+  "n_pos_banks": 100,
+  "composite": 0.853,
+  "weakest-composite": [
+   -0.07,
+   -0.103,
+   -0.042
+  ],
+  "comp_noNPL": 0.846,
+  "comp_noNPL-comp": [
+   -0.008,
+   -0.013,
+   -0.002
+  ],
+  "weakest-comp_noNPL": [
+   -0.063,
+   -0.095,
+   -0.034
+  ],
+  "comp_noAQ": 0.786,
+  "comp_noAQ-comp": [
+   -0.067,
+   -0.093,
+   -0.039
+  ],
+  "weakest-comp_noAQ": [
+   -0.003,
+   -0.044,
+   0.039
+  ],
+  "comp_oneC": 0.859,
+  "comp_oneC-comp": [
+   0.006,
+   -0.001,
+   0.013
+  ],
+  "weakest-comp_oneC": [
+   -0.076,
+   -0.111,
+   -0.046
+  ],
+  "camels": 0.805,
+  "camels-comp": [
+   -0.049,
+   -0.076,
+   -0.024
+  ],
+  "weakest-camels": [
+   -0.022,
+   -0.062,
+   0.011
+  ],
+  "camels_noA": 0.748,
+  "camels_noA-comp": [
+   -0.105,
+   -0.148,
+   -0.067
+  ],
+  "weakest-camels_noA": [
+   0.035,
+   -0.01,
+   0.081
+  ],
+  "logit": 0.833,
+  "logit-comp": [
+   -0.02,
+   -0.052,
+   0.012
+  ],
+  "weakest-logit": [
+   -0.05,
+   -0.095,
+   -0.009
+  ],
+  "logit_low": 0.634,
+  "logit_low-comp": [
+   -0.219,
+   -0.311,
+   -0.14
+  ],
+  "weakest-logit_low": [
+   0.149,
+   0.061,
+   0.244
+  ],
+  "gbm": 0.691,
+  "gbm-comp": [
+   -0.163,
+   -0.224,
+   -0.103
+  ],
+  "weakest-gbm": [
+   0.093,
+   0.044,
+   0.159
+  ],
+  "zscore": 0.847,
+  "zscore-comp": [
+   -0.007,
+   -0.042,
+   0.026
+  ],
+  "weakest-zscore": [
+   -0.063,
+   -0.098,
+   -0.033
+  ],
+  "equity": 0.484,
+  "equity-comp": [
+   -0.369,
+   -0.413,
+   -0.321
+  ],
+  "weakest-equity": [
+   0.299,
+   0.242,
+   0.347
+  ],
+  "weakest": 0.783,
+  "weakest-comp": [
+   -0.07,
+   -0.103,
+   -0.042
+  ],
+  "weakest_noC": 0.848,
+  "weakest_noC-comp": [
+   -0.006,
+   -0.032,
+   0.018
+  ],
+  "weakest-weakest_noC": [
+   -0.064,
+   -0.077,
+   -0.05
+  ],
+  "redflag": 0.871,
+  "redflag-comp": [
+   0.018,
+   -0.016,
+   0.046
+  ],
+  "weakest-redflag": [
+   -0.088,
+   -0.123,
+   -0.055
+  ],
+  "iforest": 0.824,
+  "iforest-comp": [
+   -0.029,
+   -0.079,
+   0.013
+  ],
+  "weakest-iforest": [
+   -0.041,
+   -0.085,
+   0.007
+  ]
+ },
+ "lowROAok_vs_all": {
+  "n_pos_obs": 151,
+  "n_pos_banks": 83,
+  "composite": 0.795,
+  "weakest-composite": [
+   -0.019,
+   -0.062,
+   0.017
+  ],
+  "comp_noNPL": 0.792,
+  "comp_noNPL-comp": [
+   -0.003,
+   -0.01,
+   0.003
+  ],
+  "weakest-comp_noNPL": [
+   -0.016,
+   -0.056,
+   0.023
+  ],
+  "comp_noAQ": 0.756,
+  "comp_noAQ-comp": [
+   -0.039,
+   -0.072,
+   -0.007
+  ],
+  "weakest-comp_noAQ": [
+   0.02,
+   -0.021,
+   0.063
+  ],
+  "comp_oneC": 0.786,
+  "comp_oneC-comp": [
+   -0.01,
+   -0.019,
+   0.001
+  ],
+  "weakest-comp_oneC": [
+   -0.009,
+   -0.059,
+   0.035
+  ],
+  "camels": 0.751,
+  "camels-comp": [
+   -0.045,
+   -0.079,
+   -0.014
+  ],
+  "weakest-camels": [
+   0.025,
+   -0.023,
+   0.075
+  ],
+  "camels_noA": 0.712,
+  "camels_noA-comp": [
+   -0.083,
+   -0.138,
+   -0.036
+  ],
+  "weakest-camels_noA": [
+   0.064,
+   0.01,
+   0.116
+  ],
+  "logit": 0.755,
+  "logit-comp": [
+   -0.04,
+   -0.087,
+   0.001
+  ],
+  "weakest-logit": [
+   0.021,
+   -0.032,
+   0.071
+  ],
+  "logit_low": 0.694,
+  "logit_low-comp": [
+   -0.102,
+   -0.188,
+   -0.002
+  ],
+  "weakest-logit_low": [
+   0.083,
+   -0.008,
+   0.174
+  ],
+  "gbm": 0.647,
+  "gbm-comp": [
+   -0.148,
+   -0.22,
+   -0.086
+  ],
+  "weakest-gbm": [
+   0.129,
+   0.062,
+   0.205
+  ],
+  "zscore": 0.771,
+  "zscore-comp": [
+   -0.024,
+   -0.067,
+   0.025
+  ],
+  "weakest-zscore": [
+   0.005,
+   -0.04,
+   0.039
+  ],
+  "equity": 0.709,
+  "equity-comp": [
+   -0.086,
+   -0.157,
+   -0.019
+  ],
+  "weakest-equity": [
+   0.067,
+   0.005,
+   0.125
+  ],
+  "weakest": 0.776,
+  "weakest-comp": [
+   -0.019,
+   -0.062,
+   0.017
+  ],
+  "weakest_noC": 0.745,
+  "weakest_noC-comp": [
+   -0.051,
+   -0.093,
+   -0.014
+  ],
+  "weakest-weakest_noC": [
+   0.032,
+   -0.009,
+   0.079
+  ],
+  "redflag": 0.85,
+  "redflag-comp": [
+   0.054,
+   0.01,
+   0.095
+  ],
+  "weakest-redflag": [
+   -0.073,
+   -0.118,
+   -0.036
+  ],
+  "iforest": 0.816,
+  "iforest-comp": [
+   0.021,
+   -0.034,
+   0.078
+  ],
+  "weakest-iforest": [
+   -0.04,
+   -0.096,
+   0.018
+  ]
+ },
+ "cost": {
+  "composite": {
+   "precision5": 0.133,
+   "lowNPL_recall5": 0.127
+  },
+  "weakest": {
+   "precision5": 0.165,
+   "lowNPL_recall5": 0.462
+  },
+  "redflag": {
+   "precision5": 0.125,
+   "lowNPL_recall5": 0.424
+  },
+  "iforest": {
+   "precision5": 0.078,
+   "lowNPL_recall5": 0.401
+  },
+  "composite+WLoverride": {
+   "precision5": 0.158,
+   "lowNPL_recall5": 0.4
+  }
+ },
+ "base_rate": 0.0099,
+ "missing_share": 0.0021,
+ "lowNPL_by_origin": {
+  "2007Q1": 1,
+  "2007Q2": 1,
+  "2007Q3": 3,
+  "2007Q4": 7,
+  "2008Q1": 13,
+  "2008Q2": 17,
+  "2008Q3": 22,
+  "2008Q4": 19,
+  "2009Q1": 14,
+  "2009Q2": 14,
+  "2009Q3": 9,
+  "2009Q4": 5,
+  "2010Q1": 5,
+  "2010Q2": 6,
+  "2010Q3": 5,
+  "2010Q4": 5,
+  "2011Q1": 1,
+  "2011Q2": 1,
+  "2011Q3": 3,
+  "2011Q4": 2
+ }
+}
