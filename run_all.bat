@@ -1,6 +1,6 @@
 @echo off
 REM ============================================================
-REM  Reproduce all results of the current manuscript (v21)
+REM  Reproduce all results of the current manuscript (v25)
 REM  Usage:
 REM    run_all.bat            run all models with the data snapshot, compare with results_published\
 REM    run_all.bat download   re-download the FDIC data first
@@ -40,9 +40,14 @@ for %%P in (07:main 07:cap_ge3 07:callrep 07:callrep_cap_ge3 07:cap_lt3 07:all_f
   call :STEP "fdic_v18.py 2000 %%P" "Unified run, part %%P" || goto END
 )
 call :STEP "fdic_v18.py 2000 merge" "Unified run: merge and Holm        -> data\v18.json" || goto END
+for %%P in (07:main 07:cap_ge3 07:median_npl 07:exit_low 07:exit_low_cap 07:eq_nonneg 86:main 86:cap_ge3 86:median_npl 86:exit_low 86:exit_low_cap 86:eq_nonneg) do (
+  call :STEP "fdic_v23.py 1000 %%P" "Controls and plan analyses, part %%P" || goto END
+)
+call :STEP "fdic_v23.py 1000 merge" "Controls and plan analyses: merge   -> data\v23.json" || goto END
 call :STEP "fdic_hold18.py 2000"    "Out-of-period check 2015-2026      -> data\v18_hold.json" || goto END
 call :STEP fdic_2023.py         "2023-2025 failures                              -> data\c2023.json" || goto END
-call :STEP fdic_figs.py         "Figures 1, 2, B1, B2                            -> output\" || goto END
+call :STEP fdic_figs.py         "Figures 2, B1, B2                               -> output\" || goto END
+call :STEP fdic_fig1d.py        "Figure 1 (differences from the composite)       -> output\" || goto END
 call :STEP fdic_fig5.py         "Figure 3                                        -> output\" || goto END
 
 echo [verify] Comparing data\*.json with results_published\

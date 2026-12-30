@@ -9,3 +9,4 @@ data/v18_G*.parquet
 data/v18_parts/
 data/fin_2012_2026.parquet
 data/*.log
+data/v23_parts/

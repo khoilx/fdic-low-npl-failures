@@ -1,4 +1,4 @@
-# Tail-weighted ratio scores and a capital anchor for screening failing banks: FDIC evidence from two failure waves
+# When does averaging hide failing banks? Capital anchors and tail-weighted ratio scores: FDIC evidence from two failure waves
 
 Code, data snapshot and results for the manuscript of the same topic (Bui & Luu, under review).
 The study asks whether compensatory (averaging) early-warning scores under-rank failing US banks
@@ -8,9 +8,9 @@ whose non-performing loan ratio looks normal, and whether worst-ratio screens ra
 - Confirmation wave: 1986–1992 failures (call reports 1984–1995), analysed under the plan in
   `prereg_v5_1986_1992.md`, SHA-256 `370ccd905403eb023bf95b0d39df87f9c68ed84044948876d19007af287c704d`.
 
-## Current manuscript (v21): tail-weighted ratio scores and a capital anchor
+## Current manuscript (v25)
 
-The current manuscript, "Tail-Weighted Ratio Scores and a Capital Anchor for Screening Failing Banks: Evidence from
+The current manuscript, "When Does Averaging Hide Failing Banks? Capital Anchors and Tail-Weighted Ratio Scores in
 Two US Failure Waves", is produced by the pipeline in `run_all.bat`. The pipeline of the earlier manuscript version
 (v8) is kept in `run_all_v8.bat` with its results in `results_published_v8/`.
 
@@ -21,8 +21,8 @@ run_all.bat download                re-download the FDIC data first
 sh run_v18.sh                       unified 2,000-replication step on 4 cores (Linux/macOS; needs about 8 GB RAM)
 ```
 
-`results_published/` holds the result files from which every number, table and figure of the v21 manuscript was
-generated. They were produced by the scripts below with fixed seeds; an end-to-end rerun of the whole v21 pipeline
+`results_published/` holds the result files from which every number, table and figure of the v25 manuscript was
+generated. They were produced by the scripts below with fixed seeds; an end-to-end rerun of the whole v25 pipeline
 from a clean checkout has not yet been carried out, so `verify.py` is the check to run after reproducing.
 
 ## Data
@@ -40,7 +40,7 @@ Source: FDIC BankFind Suite API (https://api.fdic.gov/banks), public data, downl
 
 A fresh download may differ slightly if the FDIC revises historical records.
 
-## Pipeline (v21)
+## Pipeline (v25)
 
 | Script | Content | Output (in `data/`) |
 |---|---|---|
@@ -52,9 +52,10 @@ A fresh download may differ slightly if the FDIC revises historical records.
 | `fdic_sens13.py`, `fdic_pool13.py` | quarterly Z-score, missing ratios, Tier 1; pooled-waves learner | `v13_sens.json`, `v13_pool.json` |
 | `fdic_tail15.py`, `fdic_tail16.py` | power means / OWA (figure); hybrid weights, year-drop, quarterly Z-score (1,000 replications) | `v15_tail.json`, `v16_hyb.json` |
 | `fdic_v18.py` (`prep`, 14 parts, `merge`) | unified run: all tail-weighted and hybrid scores, 2,000 replications, Holm over 120 comparisons, origin-block bootstrap, bank-count intervals | `v18.json` |
+| `fdic_v23.py 1000` (12 parts, `merge`; uses `data/v18_G*.parquet` from the v18 `prep` step) | Z-score + composite and + CAMELS controls, Z-score + equity + two-worst, negative-capital Z-score check, median-NPL failures, non-failure exit placebo | `v23.json` |
 | `fdic_hold18.py 2000` | out-of-period check, failures 2015–2026 | `v18_hold.json` |
 | `fdic_2023.py` | 2023–2025 failures at their last report | `c2023.json` |
-| `fdic_figs.py`, `fdic_fig5.py` | figures | `output/*.png` |
+| `fdic_figs.py`, `fdic_fig1d.py`, `fdic_fig5.py` | figures (Figure 1 as differences from the composite) | `output/*.png` |
 | `verify.py [dir]` | compares `data/*.json` with `results_published/` (or the given folder) | |
 
 ## Notes
