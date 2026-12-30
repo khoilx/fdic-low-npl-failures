@@ -1,0 +1,218 @@
+[
+ {
+  "name": "SILICON VALLEY BANK",
+  "cert": 24735,
+  "fail_q": "2023Q1",
+  "report_q": "2022Q4",
+  "assets_bn": 209.0,
+  "charter": "SM",
+  "npl_pct": 44.8,
+  "eq_ta_pct": 7.39,
+  "n_banks": 4773,
+  "worst2": {
+   "nim": 94.4,
+   "t1lev": 93.8
+  },
+  "top_pct": {
+   "composite": 58.9,
+   "camels": 19.3,
+   "equity": 26.9,
+   "weakest": 29.7,
+   "redflag": 44.1,
+   "cnt90": 31.9,
+   "top2": 28.8
+  }
+ },
+ {
+  "name": "SIGNATURE BANK",
+  "cert": 57053,
+  "fail_q": "2023Q1",
+  "report_q": "2022Q4",
+  "assets_bn": 110.4,
+  "charter": "NM",
+  "npl_pct": 56.5,
+  "eq_ta_pct": 7.26,
+  "n_banks": 4773,
+  "worst2": {
+   "nim": 94.4,
+   "nco": 83.4
+  },
+  "top_pct": {
+   "composite": 14.4,
+   "camels": 5.4,
+   "equity": 25.4,
+   "weakest": 44.3,
+   "redflag": 44.3,
+   "cnt90": 40.9,
+   "top2": 55.0
+  }
+ },
+ {
+  "name": "FIRST REPUBLIC BANK",
+  "cert": 59017,
+  "fail_q": "2023Q2",
+  "report_q": "2023Q1",
+  "assets_bn": 232.9,
+  "charter": "NM",
+  "npl_pct": 30.4,
+  "eq_ta_pct": 7.72,
+  "n_banks": 4740,
+  "worst2": {
+   "ltd": 99.8,
+   "nim": 98.4
+  },
+  "top_pct": {
+   "composite": 6.5,
+   "camels": 2.2,
+   "equity": 26.5,
+   "weakest": 12.9,
+   "redflag": 2.4,
+   "cnt90": 4.6,
+   "top2": 3.8
+  }
+ },
+ {
+  "name": "HEARTLAND TRI-STATE BANK",
+  "cert": 25851,
+  "fail_q": "2023Q3",
+  "report_q": "2023Q1",
+  "assets_bn": 0.1,
+  "charter": "SM",
+  "npl_pct": 94.3,
+  "eq_ta_pct": 5.95,
+  "n_banks": 4740,
+  "worst2": {
+   "pd30": 98.8,
+   "npl": 94.3
+  },
+  "top_pct": {
+   "composite": 20.0,
+   "camels": 23.2,
+   "equity": 9.7,
+   "weakest": 28.3,
+   "redflag": 12.2,
+   "cnt90": 3.0,
+   "top2": 15.7
+  }
+ },
+ {
+  "name": "CITIZENS BANK",
+  "cert": 8758,
+  "fail_q": "2023Q4",
+  "report_q": "2023Q3",
+  "assets_bn": 0.1,
+  "charter": "NM",
+  "npl_pct": 99.7,
+  "eq_ta_pct": -4.49,
+  "n_banks": 4686,
+  "worst2": {
+   "nco": 100.0,
+   "eq_ta": 99.9
+  },
+  "top_pct": {
+   "composite": 1.0,
+   "camels": 0.3,
+   "equity": 0.2,
+   "weakest": 0.4,
+   "redflag": 0.4,
+   "cnt90": 0.0,
+   "top2": 0.3
+  }
+ },
+ {
+  "name": "REPUBLIC BANK",
+  "cert": 27332,
+  "fail_q": "2024Q2",
+  "report_q": "2023Q4",
+  "assets_bn": 5.9,
+  "charter": "NM",
+  "npl_pct": 73.7,
+  "eq_ta_pct": 1.78,
+  "n_banks": 4658,
+  "worst2": {
+   "t1lev": 99.6,
+   "eq_ta": 99.4
+  },
+  "top_pct": {
+   "composite": 13.8,
+   "camels": 1.7,
+   "equity": 0.6,
+   "weakest": 0.5,
+   "redflag": 3.9,
+   "cnt90": 5.6,
+   "top2": 1.8
+  }
+ },
+ {
+  "name": "FIRST NB OF LINDSAY",
+  "cert": 4134,
+  "fail_q": "2024Q4",
+  "report_q": "2024Q3",
+  "assets_bn": 0.1,
+  "charter": "N",
+  "npl_pct": 99.7,
+  "eq_ta_pct": 11.14,
+  "n_banks": 4589,
+  "worst2": {
+   "pd30": 100.0,
+   "nco": 100.0
+  },
+  "top_pct": {
+   "composite": 15.3,
+   "camels": 17.9,
+   "equity": 63.4,
+   "weakest": 11.2,
+   "redflag": 0.3,
+   "cnt90": 5.8,
+   "top2": 0.1
+  }
+ },
+ {
+  "name": "PULASKI SAVINGS BANK",
+  "cert": 28611,
+  "fail_q": "2025Q1",
+  "report_q": "2024Q3",
+  "assets_bn": 0.0,
+  "charter": "SI",
+  "npl_pct": 6.7,
+  "eq_ta_pct": 10.16,
+  "n_banks": 4589,
+  "worst2": {
+   "roa": 97.3,
+   "liq": 96.1
+  },
+  "top_pct": {
+   "composite": 37.7,
+   "camels": 37.9,
+   "equity": 51.9,
+   "weakest": 56.3,
+   "redflag": 24.6,
+   "cnt90": 15.0,
+   "top2": 15.3
+  }
+ },
+ {
+  "name": "SANTA ANNA NATIONAL BANK",
+  "cert": 5520,
+  "fail_q": "2025Q2",
+  "report_q": "2024Q4",
+  "assets_bn": 0.1,
+  "charter": "N",
+  "npl_pct": 59.7,
+  "eq_ta_pct": 5.97,
+  "n_banks": 4560,
+  "worst2": {
+   "eq_ta": 93.7,
+   "t1lev": 84.6
+  },
+  "top_pct": {
+   "composite": 72.1,
+   "camels": 62.1,
+   "equity": 6.3,
+   "weakest": 17.1,
+   "redflag": 48.4,
+   "cnt90": 57.6,
+   "top2": 53.5
+  }
+ }
+]

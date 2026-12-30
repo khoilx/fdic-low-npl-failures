@@ -1,0 +1,177 @@
+{
+ "07": {
+  "median": {
+   "fail_high": {
+    "eq_ta": 3.34,
+    "t1lev": 3.08,
+    "npl": 12.85,
+    "roa": -4.0,
+    "nim": 2.68,
+    "bro": 6.26,
+    "ltd": 81.54,
+    "core": 73.1,
+    "liq": 17.92,
+    "ore": 3.04
+   },
+   "fail_low": {
+    "eq_ta": 7.42,
+    "t1lev": 7.15,
+    "npl": 1.87,
+    "roa": -1.94,
+    "nim": 3.49,
+    "bro": 5.72,
+    "ltd": 88.83,
+    "core": 61.18,
+    "liq": 14.65,
+    "ore": 0.74
+   },
+   "surv": {
+    "eq_ta": 10.19,
+    "t1lev": 9.61,
+    "npl": 1.48,
+    "roa": 0.69,
+    "nim": 3.77,
+    "bro": 0.0,
+    "ltd": 79.28,
+    "core": 73.48,
+    "liq": 26.39,
+    "ore": 0.19
+   }
+  },
+  "n": {
+   "fail_high": 1775,
+   "fail_low": 105,
+   "surv": 153589
+  },
+  "n_banks": 8598,
+  "n_obs": 155469,
+  "fail_banks": 487,
+  "base_rate": 0.0121,
+  "per_origin": [
+   7082,
+   8351
+  ],
+  "conc_low": {
+   "obs": 105,
+   "banks": 52,
+   "eq_pct_ge90": 0.495,
+   "n_ext90": 4.19,
+   "gap_top2_vs_mean": 32.1,
+   "thrift": 0.219,
+   "eq_median": 7.42
+  },
+  "conc_low_cap": {
+   "obs": 79,
+   "banks": 43,
+   "eq_pct_ge90": 0.329,
+   "n_ext90": 3.84,
+   "gap_top2_vs_mean": 30.8,
+   "thrift": 0.139,
+   "eq_median": 8.23
+  },
+  "conc_low_undercap": {
+   "obs": 26,
+   "banks": 17,
+   "eq_pct_ge90": 1.0,
+   "n_ext90": 5.27,
+   "gap_top2_vs_mean": 36.1,
+   "thrift": 0.462,
+   "eq_median": 1.19
+  },
+  "low_by_year": {
+   "2008": 35,
+   "2009": 42,
+   "2010": 21,
+   "2011": 7
+  }
+ },
+ "86": {
+  "median": {
+   "fail_high": {
+    "eq_ta": 0.46,
+    "t1lev": 0.0,
+    "npl": 10.59,
+    "roa": -3.13,
+    "nim": 2.37,
+    "bro": 0.0,
+    "ltd": 70.51,
+    "core": 83.18,
+    "liq": 18.81,
+    "ore": 4.19
+   },
+   "fail_low": {
+    "eq_ta": 1.26,
+    "t1lev": 0.0,
+    "npl": 1.8,
+    "roa": -0.88,
+    "nim": 2.0,
+    "bro": 0.0,
+    "ltd": 69.15,
+    "core": 81.78,
+    "liq": 22.67,
+    "ore": 1.34
+   },
+   "surv": {
+    "eq_ta": 7.98,
+    "t1lev": 7.87,
+    "npl": 1.48,
+    "roa": 0.92,
+    "nim": 4.22,
+    "bro": 0.0,
+    "ltd": 64.36,
+    "core": 80.87,
+    "liq": 33.83,
+    "ore": 0.2
+   }
+  },
+  "n": {
+   "fail_high": 5655,
+   "fail_low": 1126,
+   "surv": 384161
+  },
+  "n_banks": 19196,
+  "n_obs": 390942,
+  "fail_banks": 1845,
+  "base_rate": 0.0173,
+  "per_origin": [
+   13809,
+   17523
+  ],
+  "conc_low": {
+   "obs": 1126,
+   "banks": 475,
+   "eq_pct_ge90": 0.812,
+   "n_ext90": 4.66,
+   "gap_top2_vs_mean": 30.3,
+   "thrift": 0.631,
+   "eq_median": 1.26
+  },
+  "conc_low_cap": {
+   "obs": 344,
+   "banks": 190,
+   "eq_pct_ge90": 0.384,
+   "n_ext90": 3.27,
+   "gap_top2_vs_mean": 30.9,
+   "thrift": 0.273,
+   "eq_median": 5.5
+  },
+  "conc_low_undercap": {
+   "obs": 782,
+   "banks": 340,
+   "eq_pct_ge90": 1.0,
+   "n_ext90": 5.26,
+   "gap_top2_vs_mean": 30.1,
+   "thrift": 0.788,
+   "eq_median": 0.03
+  },
+  "low_by_year": {
+   "1986": 23,
+   "1987": 105,
+   "1988": 223,
+   "1989": 297,
+   "1990": 259,
+   "1991": 146,
+   "1992": 73
+  }
+ }
+}

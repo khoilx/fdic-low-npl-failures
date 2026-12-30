@@ -1,0 +1,307 @@
+{
+ "tuning07": [
+  {
+   "origin": "2008Q1",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": false
+  },
+  {
+   "origin": "2008Q2",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": false
+  },
+  {
+   "origin": "2008Q3",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": false
+  },
+  {
+   "origin": "2008Q4",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": false
+  },
+  {
+   "origin": "2009Q1",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2009Q2",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2009Q3",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2009Q4",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2010Q1",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2010Q2",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2010Q3",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2010Q4",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2011Q1",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2011Q2",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2011Q3",
+   "gbm": 3,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "2011Q4",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "2012Q1",
+   "gbm": 2,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "2012Q2",
+   "gbm": 3,
+   "C": 1.0,
+   "tuned": true
+  },
+  {
+   "origin": "2012Q3",
+   "gbm": 3,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "2012Q4",
+   "gbm": 1,
+   "C": 0.01,
+   "tuned": true
+  }
+ ],
+ "tuning86": [
+  {
+   "origin": "1986Q4",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": false
+  },
+  {
+   "origin": "1987Q1",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1987Q2",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1987Q3",
+   "gbm": 3,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1987Q4",
+   "gbm": 3,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1988Q1",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1988Q2",
+   "gbm": 3,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1988Q3",
+   "gbm": 3,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1988Q4",
+   "gbm": 0,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1989Q1",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1989Q2",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1989Q3",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1989Q4",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1990Q1",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1990Q2",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1990Q3",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1990Q4",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1991Q1",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1991Q2",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1991Q3",
+   "gbm": 3,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1991Q4",
+   "gbm": 0,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1992Q1",
+   "gbm": 1,
+   "C": 0.01,
+   "tuned": true
+  },
+  {
+   "origin": "1992Q2",
+   "gbm": 1,
+   "C": 0.1,
+   "tuned": true
+  },
+  {
+   "origin": "1992Q3",
+   "gbm": 1,
+   "C": 1.0,
+   "tuned": true
+  },
+  {
+   "origin": "1992Q4",
+   "gbm": 1,
+   "C": 1.0,
+   "tuned": true
+  }
+ ],
+ "features07": [
+  "p_eq_ta",
+  "p_t1lev",
+  "p_npl",
+  "p_pd30",
+  "p_nco",
+  "p_ore",
+  "p_res",
+  "p_roa",
+  "p_nim",
+  "p_liq",
+  "p_bro",
+  "p_ltd",
+  "p_core",
+  "p_oa"
+ ],
+ "features86": [
+  "p_eq_ta",
+  "p_t1lev",
+  "p_npl",
+  "p_nco",
+  "p_ore",
+  "p_res",
+  "p_roa",
+  "p_nim",
+  "p_liq",
+  "p_bro",
+  "p_ltd",
+  "p_core",
+  "p_oa"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "07": {
+  "obs": 52,
+  "banks": 13,
+  "low_npl_obs": 40,
+  "low_npl_banks": 11
+ },
+ "86": {
+  "obs": 1114,
+  "banks": 293,
+  "low_npl_obs": 258,
+  "low_npl_banks": 94
+ }
+}

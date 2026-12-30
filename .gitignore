@@ -3,3 +3,9 @@ data/G*.parquet
 data/T.parquet
 data/*.json
 __pycache__/
+data/P07.parquet
+data/P86.parquet
+data/v18_G*.parquet
+data/v18_parts/
+data/fin_2012_2026.parquet
+data/*.log

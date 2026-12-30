@@ -1,0 +1,289 @@
+{
+ "K": 13,
+ "rho": 0.3,
+ "N0": 20000,
+ "N1": 400,
+ "reps": 20,
+ "grid": [
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 1,
+   "composite": 0.5529,
+   "top2": 0.6624,
+   "redflag": 0.7451,
+   "cnt90": 0.623,
+   "equity": 0.538
+  },
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 2,
+   "composite": 0.587,
+   "top2": 0.6928,
+   "redflag": 0.7163,
+   "cnt90": 0.6516,
+   "equity": 0.5505
+  },
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 3,
+   "composite": 0.6075,
+   "top2": 0.693,
+   "redflag": 0.7032,
+   "cnt90": 0.6606,
+   "equity": 0.561
+  },
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 4,
+   "composite": 0.6322,
+   "top2": 0.7006,
+   "redflag": 0.7011,
+   "cnt90": 0.6743,
+   "equity": 0.5707
+  },
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 6,
+   "composite": 0.6655,
+   "top2": 0.7052,
+   "redflag": 0.6982,
+   "cnt90": 0.6903,
+   "equity": 0.6007
+  },
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 9,
+   "composite": 0.709,
+   "top2": 0.718,
+   "redflag": 0.7066,
+   "cnt90": 0.7153,
+   "equity": 0.6289
+  },
+  {
+   "regime": "random",
+   "D": 2.0,
+   "m": 13,
+   "composite": 0.7449,
+   "top2": 0.7259,
+   "redflag": 0.7076,
+   "cnt90": 0.7357,
+   "equity": 0.648
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 1,
+   "composite": 0.5631,
+   "top2": 0.7291,
+   "redflag": 0.9102,
+   "cnt90": 0.6725,
+   "equity": 0.5364
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 2,
+   "composite": 0.6114,
+   "top2": 0.8242,
+   "redflag": 0.861,
+   "cnt90": 0.7328,
+   "equity": 0.5686
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 3,
+   "composite": 0.6539,
+   "top2": 0.8264,
+   "redflag": 0.8358,
+   "cnt90": 0.7585,
+   "equity": 0.5879
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 4,
+   "composite": 0.6818,
+   "top2": 0.8181,
+   "redflag": 0.8203,
+   "cnt90": 0.7672,
+   "equity": 0.614
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 6,
+   "composite": 0.7324,
+   "top2": 0.8149,
+   "redflag": 0.8065,
+   "cnt90": 0.7876,
+   "equity": 0.6386
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 9,
+   "composite": 0.7937,
+   "top2": 0.8204,
+   "redflag": 0.8034,
+   "cnt90": 0.8131,
+   "equity": 0.6825
+  },
+  {
+   "regime": "random",
+   "D": 3.0,
+   "m": 13,
+   "composite": 0.8374,
+   "top2": 0.8161,
+   "redflag": 0.7939,
+   "cnt90": 0.8278,
+   "equity": 0.725
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 1,
+   "composite": 0.5569,
+   "top2": 0.6537,
+   "redflag": 0.7171,
+   "cnt90": 0.6235,
+   "equity": 0.9213
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 2,
+   "composite": 0.5888,
+   "top2": 0.688,
+   "redflag": 0.7088,
+   "cnt90": 0.649,
+   "equity": 0.84
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 3,
+   "composite": 0.611,
+   "top2": 0.6921,
+   "redflag": 0.7006,
+   "cnt90": 0.6615,
+   "equity": 0.8406
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 4,
+   "composite": 0.6304,
+   "top2": 0.7018,
+   "redflag": 0.7067,
+   "cnt90": 0.6755,
+   "equity": 0.8448
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 6,
+   "composite": 0.6521,
+   "top2": 0.7028,
+   "redflag": 0.7028,
+   "cnt90": 0.6843,
+   "equity": 0.8404
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 9,
+   "composite": 0.6822,
+   "top2": 0.7143,
+   "redflag": 0.7095,
+   "cnt90": 0.7014,
+   "equity": 0.8412
+  },
+  {
+   "regime": "capital",
+   "D": 2.0,
+   "m": 13,
+   "composite": 0.7141,
+   "top2": 0.7208,
+   "redflag": 0.7145,
+   "cnt90": 0.7183,
+   "equity": 0.8423
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 1,
+   "composite": 0.5636,
+   "top2": 0.7138,
+   "redflag": 0.847,
+   "cnt90": 0.6694,
+   "equity": 0.9828
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 2,
+   "composite": 0.6121,
+   "top2": 0.8182,
+   "redflag": 0.8489,
+   "cnt90": 0.7316,
+   "equity": 0.9349
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 3,
+   "composite": 0.651,
+   "top2": 0.8173,
+   "redflag": 0.8289,
+   "cnt90": 0.7525,
+   "equity": 0.9339
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 4,
+   "composite": 0.677,
+   "top2": 0.815,
+   "redflag": 0.8211,
+   "cnt90": 0.7629,
+   "equity": 0.9304
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 6,
+   "composite": 0.7148,
+   "top2": 0.8108,
+   "redflag": 0.8136,
+   "cnt90": 0.7755,
+   "equity": 0.9332
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 9,
+   "composite": 0.7605,
+   "top2": 0.8164,
+   "redflag": 0.8149,
+   "cnt90": 0.7948,
+   "equity": 0.9329
+  },
+  {
+   "regime": "capital",
+   "D": 3.0,
+   "m": 13,
+   "composite": 0.7945,
+   "top2": 0.8182,
+   "redflag": 0.8171,
+   "cnt90": 0.8092,
+   "equity": 0.9336
+  }
+ ]
+}
