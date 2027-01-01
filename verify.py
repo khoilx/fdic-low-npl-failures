@@ -1,4 +1,4 @@
-"""Compare results regenerated in data/ with the published results (default results_published/; pass results_published_v8 for the earlier pipeline)."""
+"""Compare results regenerated in data/ with the published results (default folder results_published/)."""
 import json, os, sys
 
 def flat(o, p=""):

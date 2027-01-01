@@ -1,4 +1,4 @@
-"""Figure 5 (v15): AUC of power means of the ratio percentiles against the tail weight r, with Z-score and hybrid references."""
+"""Figure 3: AUC of power means of the ratio percentiles against the tail weight r, with Z-score and hybrid references."""
 import json, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 T = json.load(open("data/v15_tail.json")); RS = T["r"]
 fig, ax = plt.subplots(1, 2, figsize=(7.2, 3.4), sharey=False)

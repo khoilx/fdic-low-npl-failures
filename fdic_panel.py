@@ -1,6 +1,6 @@
-"""Build the bank-quarter panels for both failure waves (v10).
+"""Build the bank-quarter panels for both failure waves.
 
-Changes relative to fdic_an.py / fdic_90.py:
+Design choices:
 - outcome = FDIC resolution type FAILURE only; observations with an ASSISTANCE event within the next 4 quarters are removed
   (open-bank assistance, e.g. 2008-09 Citigroup and Bank of America subsidiaries, is not a failure);
 - charter class (BKCLASS, quarterly) attached: thrift = SA, SB, SI or SL, commercial = N, NM or SM;

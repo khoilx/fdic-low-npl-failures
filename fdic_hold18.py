@@ -1,4 +1,4 @@
-"""v18 out-of-period holdout: failures 2015-2026, origins 2014Q4-2025Q3, every screen fixed in advance (no parameter is
+"""Out-of-period holdout: failures 2015-2026, origins 2014Q4-2025Q3, every screen fixed in advance (no parameter is
 re-estimated on this period except the boosting benchmark, which is trained only on the two earlier waves).
 Output: data/v18_hold.json."""
 import json, sys, numpy as np, pandas as pd

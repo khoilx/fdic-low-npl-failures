@@ -1,4 +1,4 @@
-"""v18: download full call-report items for 2015-2018 and 2025-2026 (out-of-period holdout), and refresh the failure list."""
+"""Download full call-report items for 2015-2018 and 2025-2026 (out-of-period holdout), and refresh the failure list."""
 import pandas as pd, json
 from fdic_dl_class import FULL, pull, get   # noqa
 X = pull(list(range(2015, 2019)) + [2025, 2026], FULL)

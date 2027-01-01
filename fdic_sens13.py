@@ -1,4 +1,4 @@
-"""v13 sensitivity: Z-score from de-cumulated quarterly ROA; missing-percentile rules; scores without Tier 1.
+"""Sensitivity: Z-score from de-cumulated quarterly ROA; missing-percentile rules; scores without Tier 1.
 Same common evaluation sample as fdic_main.py. Output: data/v13_sens.json."""
 import json, sys, numpy as np, pandas as pd
 import fdic_main as M

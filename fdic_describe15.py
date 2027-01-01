@@ -1,4 +1,4 @@
-"""Descriptive statistics for the v10 manuscript: median ratios by group, capital and charter profile, distress concentration.
+"""Descriptive statistics: median ratios by group, capital and charter profile, distress concentration.
 Writes data/desc15.json."""
 import json, sys, numpy as np, pandas as pd
 sys.argv = sys.argv[:1]

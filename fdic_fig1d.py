@@ -1,4 +1,4 @@
-"""v23 Figure 1: difference in pooled AUC from the ratio composite with 95% bootstrap interval, drawn on a difference axis."""
+"""Figure 1: difference in pooled AUC from the ratio composite with 95% bootstrap interval, drawn on a difference axis."""
 import json, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt

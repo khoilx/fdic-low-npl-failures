@@ -1,4 +1,4 @@
-"""v16 mechanism check for P5: a mixed population of failing banks. A share f carries capital-led distress (capital ratio hit with half
+"""Mechanism check for P5: a mixed population of failing banks. A share f carries capital-led distress (capital ratio hit with half
 the budget plus m-1 other ratios), the rest carry distress in m varying non-capital ratios. Compares the capital ratio, the two-worst score,
 the mean of squared percentiles and their equal-weight rank hybrids. Writes data/sim16.json."""
 import json, numpy as np

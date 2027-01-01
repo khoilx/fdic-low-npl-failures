@@ -8,22 +8,18 @@ whose non-performing loan ratio looks normal, and whether worst-ratio screens ra
 - Confirmation wave: 1986–1992 failures (call reports 1984–1995), analysed under the plan in
   `prereg_v5_1986_1992.md`, SHA-256 `370ccd905403eb023bf95b0d39df87f9c68ed84044948876d19007af287c704d`.
 
-## Current manuscript (v25)
-
-The current manuscript, "When Does Averaging Hide Failing Banks? Capital Anchors and Tail-Weighted Ratio Scores in
-Two US Failure Waves", is produced by the pipeline in `run_all.bat`. The pipeline of the earlier manuscript version
-(v8) is kept in `run_all_v8.bat` with its results in `results_published_v8/`.
+## Reproduce
 
 ```
 pip install -r requirements.txt     (Python 3.12)
-run_all.bat                         all models with the data snapshot, then compare with results_published\
+run_all.bat                         Windows: all models with the data snapshot, compare with results_published\, build tables
 run_all.bat download                re-download the FDIC data first
-sh run_v18.sh                       unified 2,000-replication step on 4 cores (Linux/macOS; needs about 8 GB RAM)
+sh run_all.sh                       Linux/macOS/Git Bash: same, bootstrap parts on P cores (P=3 by default; about 8 GB RAM)
+python make_tables.py               build every table of the manuscript from results_published/ into output/tables/
 ```
 
-`results_published/` holds the result files from which every number, table and figure of the v25 manuscript was
-generated. They were produced by the scripts below with fixed seeds; an end-to-end rerun of the whole v25 pipeline
-from a clean checkout has not yet been carried out, so `verify.py` is the check to run after reproducing.
+`results_published/` holds the result files from which every number, table and figure of the manuscript is generated.
+The full pipeline was rerun from a clean clone of this repository on 1 January 2027 (about 11 hours on an 8-core, 8 GB machine); `verify.py` reported 0 differing values across all 17 JSON files in `results_published/`.
 
 ## Data
 
@@ -40,7 +36,7 @@ Source: FDIC BankFind Suite API (https://api.fdic.gov/banks), public data, downl
 
 A fresh download may differ slightly if the FDIC revises historical records.
 
-## Pipeline (v25)
+## Pipeline
 
 | Script | Content | Output (in `data/`) |
 |---|---|---|
@@ -56,7 +52,8 @@ A fresh download may differ slightly if the FDIC revises historical records.
 | `fdic_hold18.py 2000` | out-of-period check, failures 2015–2026 | `v18_hold.json` |
 | `fdic_2023.py` | 2023–2025 failures at their last report | `c2023.json` |
 | `fdic_figs.py`, `fdic_fig1d.py`, `fdic_fig5.py` | figures (Figure 1 as differences from the composite) | `output/*.png` |
-| `verify.py [dir]` | compares `data/*.json` with `results_published/` (or the given folder) | |
+| `verify.py` | compares `data/*.json` with `results_published/` | |
+| `make_tables.py [--data]` | builds Tables 1–7, A1, A2 and B1 as CSV and Markdown from `results_published/` (or `data/`) | `output/tables/` |
 
 ## Notes
 
@@ -65,11 +62,6 @@ A fresh download may differ slightly if the FDIC revises historical records.
 - Holm p-values in `v18.json` (`holm_vs_z_norm`) use a normal approximation to the bootstrap distribution.
 - Past-due loans (P3LNLS) are unavailable before 1991 and are dropped in the 1986–92 wave.
 - Tier 1 leverage (RBC1AAJ) is reported as zero for about 18% of institutions before 1990.
-
-## Earlier pipeline (v8)
-
-See `run_all_v8.bat`; scripts `fdic_an.py`, `fdic_rob.py`, `fdic_v3.py`, `fdic_v4add.py`, `fdic_90.py`,
-`fdic_90_t1na.py`, `fdic_cross.py`, `fdic_v6.py`; results in `results_published_v8/`.
 
 ## License
 

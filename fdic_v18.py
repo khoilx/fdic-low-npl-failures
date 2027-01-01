@@ -1,4 +1,4 @@
-"""v18: one unified run. Same common sample with assistance rows removed before ranking; every score (power means, OWA,
+"""One unified run. Same common sample with assistance rows removed before ranking; every score (power means, OWA,
 two-worst, Z-score hybrids, learners) evaluated on one bootstrap draw per design (NB = 2000, bank-clustered); Holm over the
 full family of tail-weighted scores and hybrids against the Z-score; origin-block bootstrap for the key differences; bootstrap
 intervals for bank-level top-5% counts. Output: data/v18.json."""

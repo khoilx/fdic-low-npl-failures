@@ -1,4 +1,4 @@
-"""v13b: pooled real-time learner for 2007-13 (all 1986-92 origins + 2007-13 origins up to o-4), and top2_na diagnostics.
+"""Pooled real-time learner for 2007-13 (all 1986-92 origins + 2007-13 origins up to o-4), and top2_na diagnostics.
 Same common sample as fdic_main.py. Output: data/v13_pool.json."""
 import json, sys, numpy as np, pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier

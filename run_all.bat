@@ -1,12 +1,11 @@
 @echo off
 REM ============================================================
-REM  Reproduce all results of the current manuscript (v25)
+REM  Reproduce all results of the manuscript
 REM  Usage:
 REM    run_all.bat            run all models with the data snapshot, compare with results_published\
 REM    run_all.bat download   re-download the FDIC data first
 REM  Sequential run takes many hours (several 2,000-replication bootstraps);
 REM  on Linux/macOS, run_v18.sh runs the unified v18 step on 4 cores.
-REM  The earlier pipeline (manuscript v8) is run_all_v8.bat.
 REM ============================================================
 setlocal
 cd /d "%~dp0"
@@ -53,6 +52,7 @@ call :STEP fdic_fig5.py         "Figure 3                                       
 echo [verify] Comparing data\*.json with results_published\
 %PY% verify.py results_published
 if errorlevel 1 ( echo Some results differ from the published ones - see above & goto END )
+%PY% make_tables.py --data
 echo Done. All results match results_published\.   Log: %LOG%
 goto END
 

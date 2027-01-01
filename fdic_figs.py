@@ -1,4 +1,4 @@
-"""Figures for the v10 manuscript: output/fig1_auc.png, output/fig2_top5.png, output/fig3_sim.png."""
+"""Figures: output/fig1_auc.png, output/fig2_top5.png, output/fig3_sim.png."""
 import json, os, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt

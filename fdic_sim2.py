@@ -1,4 +1,4 @@
-"""Mechanism simulation, part 2 (v11): can a learner trained on failures recover the worst-ratio rule, and how many
+"""Mechanism simulation, part 2: can a learner trained on failures recover the worst-ratio rule, and how many
 failures does it need? Same data-generating process as fdic_sim.py ('random' regime, D = 3). For each m, a logit with
 splines and pairwise interactions and gradient boosting are trained on n_fail failures and 20,000 survivors and scored
 on an independent test sample. Writes data/sim2.json."""

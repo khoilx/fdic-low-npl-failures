@@ -1,4 +1,4 @@
-"""Count observations removed because an FDIC ASSISTANCE event follows within 4 quarters (v10). Writes data/assist.json."""
+"""Count observations removed because an FDIC ASSISTANCE event follows within 4 quarters. Writes data/assist.json."""
 import json, pandas as pd
 from fdic_panel import build
 O07 = [pd.Period(f"{y}Q{k}", "Q") for y in range(2006, 2013) for k in (1, 2, 3, 4)][3:]

@@ -1,4 +1,4 @@
-"""v16: robustness of the Z-score + tail hybrids. Ranks computed among non-assistance rows; weight grid; non-capital two-worst control;
+"""Robustness of the Z-score + tail hybrids. Ranks computed among non-assistance rows; weight grid; non-capital two-worst control;
 quarterly-ROA Z-score; Holm over the hybrid family; leave-one-origin-year-out; bank-level top-5% counts. Output: data/v16_hyb.json."""
 import json, sys, numpy as np, pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier

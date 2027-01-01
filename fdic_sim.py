@@ -1,4 +1,4 @@
-"""Mechanism simulation (v10): when does a worst-ratio screen beat an average, and when does one ratio suffice?
+"""Mechanism simulation: when does a worst-ratio screen beat an average, and when does one ratio suffice?
 
 K ratios, latent standard normal with common correlation rho. A failing bank carries a fixed distress budget D
 (Euclidean shift in latent units) spread equally over m ratios:

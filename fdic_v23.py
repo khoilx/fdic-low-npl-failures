@@ -1,4 +1,4 @@
-"""v23: controls and commitments raised in review. On the cached unified-run sample (data/v18_G*.parquet):
+"""Controls for the capital-anchored combinations and the analyses committed in the plan. On the cached unified-run sample (data/v18_G*.parquet):
 - Z-score + plain average (composite) and Z-score + CAMELS composite as controls for the tail-weighted hybrid;
 - the fifteenth score (Z-score + equity + two-worst) reported;
 - direct test against the tuned spline logit;

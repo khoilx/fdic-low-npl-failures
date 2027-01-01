@@ -1,4 +1,4 @@
-"""v15: tail-weighted aggregation. Power means of the ratio percentiles, M_r = mean((p/100)^r)^(1/r), r = 1 (composite) ... 16 (near max);
+"""Tail-weighted aggregation. Power means of the ratio percentiles, M_r = mean((p/100)^r)^(1/r), r = 1 (composite) ... 16 (near max);
 rank-weighted OWA; Z-score-anchored hybrids. Same common evaluation sample as fdic_main.py. Output: data/v15_tail.json."""
 import json, sys, numpy as np, pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier

@@ -1,4 +1,4 @@
-"""Main evaluation (v10): pooled within-origin AUC with bank-clustered bootstrap, top-5% capture, subgroups.
+"""Main evaluation: pooled within-origin AUC with bank-clustered bootstrap, top-5% capture, subgroups.
 Reads data/P07.parquet, data/P86.parquet; writes data/v10.json.
 Usage: python fdic_main.py [n_boot]   (default 2000)
 """

@@ -1,4 +1,4 @@
-"""v11 additions: call-report filers (commercial and savings banks: N, NM, SM, SB, SI) vs savings associations (SA, SL),
+"""Additions: call-report filers (commercial and savings banks: N, NM, SM, SB, SI) vs savings associations (SA, SL),
 on the common evaluation sample. Writes data/v11_charter.json."""
 import json, pandas as pd
 import fdic_main as M

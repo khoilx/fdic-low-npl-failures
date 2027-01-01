@@ -1,4 +1,4 @@
-"""Descriptive statistics for the v10 manuscript: median ratios by group, capital and charter profile, distress concentration.
+"""Descriptive statistics: median ratios by group, capital and charter profile, distress concentration.
 Writes data/desc10.json."""
 import json, numpy as np, pandas as pd
 RAT = {"eq_ta": 100, "t1lev": 1, "npl": 100, "roa": 1, "nim": 1, "bro": 100, "ltd": 100, "core": 100, "liq": 100, "ore": 100}
